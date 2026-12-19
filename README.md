@@ -79,6 +79,8 @@ I believe every project, big or small, is a chance to learn something new.
 
 ### 📫 Let's Connect
 
+### 📫 Let's Connect
+
 <p align="left">
   <a href="https://www.linkedin.com/in/muhammad-raafi-suryadi-4857aa275/">
     <img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Raafi%20Suryadi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -86,8 +88,10 @@ I believe every project, big or small, is a chance to learn something new.
   <a href="https://github.com/Tobaisland">
     <img src="https://img.shields.io/badge/GitHub-@Tobaisland-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="https://instagram.com/rapsur._">
+    <img src="https://img.shields.io/badge/Instagram-@rapsur._-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
 </p>
-
 ---
 
 *“Still learning, still growing — but always committed to building meaningful technology.”*
