@@ -79,8 +79,6 @@ I believe every project, big or small, is a chance to learn something new.
 
 ### 📫 Let's Connect
 
-### 📫 Let's Connect
-
 <p align="left">
   <a href="https://www.linkedin.com/in/muhammad-raafi-suryadi-4857aa275/">
     <img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Raafi%20Suryadi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
