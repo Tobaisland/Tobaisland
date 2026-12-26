@@ -2,7 +2,7 @@
 
 > Informatics Engineering Student at TEDC Bandung Polytechnic
 
-I am an Informatics Engineering student who is passionate about understanding how technology works — from writing code, managing data, building networks, to securing systems.
+I am an Informatics Engineering student who is passionate about understanding how technology works from writing code, managing data, building networks, to securing systems.
 
 For me, Informatics is not just about one field. It's about connecting ideas, solving real problems, and creating something useful for others.
 
@@ -55,7 +55,7 @@ Networking is one part of my journey in Informatics. Through Cisco Networking Ac
 - Networking Devices and Initial Configuration
 - Network Addressing and Basic Troubleshooting
 
-> These badges represent my foundation — not the finish line.
+> These badges represent my foundation not the finish line.
 
 ---
 
